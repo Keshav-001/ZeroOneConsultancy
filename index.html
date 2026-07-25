@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zero One Consultancy | Always On</title>
+  <meta name="description" content="Comprehensive Business Solutions for Healthcare Enterprises. Your dedicated implementation partner from hospital setup to sustainable revenue growth." />
+  <meta name="keywords" content="healthcare consultancy, hospital setup, SaaS implementation, healthcare IT, digital marketing, HR compliance" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Particle Canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <img src="assets/logo.png" alt="Zero One Consultancy" class="logo-img" />
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#why-us" class="nav-link">Why Us</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#expertise" class="nav-link">Expertise</a>
+        <a href="#cta" class="nav-link">Contact</a>
+      </div>
+      <a href="mailto:Keshav@ZeroOneConsultancy.com" class="nav-cta">Get Started</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        <span>Always On.</span>
+      </div>
+      <h1 class="hero-title reveal-up">
+        Comprehensive<br />
+        <span class="gradient-text">Business Solutions</span><br />
+        for Healthcare Enterprises
+      </h1>
+      <p class="hero-subtitle reveal-up">
+        Your dedicated implementation partner—guiding you from initial hospital setup to sustainable revenue growth.
+      </p>
+      <p class="hero-body reveal-up">
+        We move beyond traditional advice; we are a partner that executes. With over 12 years of specialized experience, we manage your complete operational ecosystem.<br />
+        <strong>One partner. Complete transformation.</strong>
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="mailto:Keshav@ZeroOneConsultancy.com" class="btn btn-primary">
+          <span>Schedule a Consultation</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#services" class="btn btn-outline">
+          <span>Explore Services</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- VALUE PROPOSITION -->
+  <section class="value-prop" id="value-prop">
+    <div class="container">
+      <div class="value-prop-inner reveal-fade">
+        <div class="value-glow"></div>
+        <h2 class="section-title">We Transform Healthcare Businesses Into <span class="gradient-text">High-Performing Enterprises.</span></h2>
+        <p class="value-supporting">
+          We eliminate operational complexity, reduce costs, and accelerate revenue by integrating specialized implementation, unified software solutions, operational automation, and growth marketing into one seamless partnership.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIVE PILLARS OF SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">What We Deliver</span>
+        <h2 class="section-title">The Five Pillars of <span class="gradient-text">Our Services</span></h2>
+        <p class="section-desc">Every pillar is designed to eliminate a critical operational gap, ensuring your healthcare enterprise runs as a unified, high-performing machine.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <!-- Pillar 1 -->
+        <div class="pillar-card reveal-up" data-delay="0">
+          <div class="pillar-number">01</div>
+          <div class="pillar-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="8" y="24" width="48" height="32" rx="3"/><path d="M20 24V16a12 12 0 0124 0v8"/><circle cx="32" cy="40" r="4"/><path d="M32 44v6"/></svg>
+          </div>
+          <h3>Healthcare Setup &amp; Operational Infrastructure</h3>
+          <p class="pillar-core">Transforming a raw vision into a fully compliant, operational facility.</p>
+          <ul class="pillar-deliverables">
+            <li>Hospital setup management</li>
+            <li>Registration process &amp; paperwork</li>
+            <li>Interior design oversight</li>
+            <li>Vendor &amp; asset management</li>
+          </ul>
+          <div class="pillar-impact">
+            <span class="impact-label">Business Impact</span>
+            <p>Faster Market Entry — Launch fully compliant from day one.</p>
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="pillar-card reveal-up" data-delay="100">
+          <div class="pillar-number">02</div>
+          <div class="pillar-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="52" height="36" rx="3"/><path d="M6 20h52"/><path d="M18 30h12M18 36h8"/><rect x="40" y="28" width="12" height="12" rx="2"/></svg>
+          </div>
+          <h3>IT &amp; SaaS Implementation</h3>
+          <p class="pillar-core">Establishing a unified software backbone to power all daily operations.</p>
+          <ul class="pillar-deliverables">
+            <li>Complete IT (SaaS) setup</li>
+            <li>Appointments, billing, diagnostics, pharma</li>
+            <li>Email &amp; internal chat applications</li>
+            <li>Dedicated support &amp; training</li>
+          </ul>
+          <div class="pillar-impact">
+            <span class="impact-label">Business Impact</span>
+            <p>Operational Lock-In — Centralized workflow on one integrated system.</p>
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="pillar-card reveal-up" data-delay="200">
+          <div class="pillar-number">03</div>
+          <div class="pillar-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="32" cy="20" r="10"/><path d="M12 56v-4a20 20 0 0140 0v4"/><path d="M32 34v8"/><path d="M28 38h8"/></svg>
+          </div>
+          <h3>HR, Payroll &amp; Financial Compliance</h3>
+          <p class="pillar-core">Removing heavy administrative burdens from your leadership team.</p>
+          <ul class="pillar-deliverables">
+            <li>Hiring, HR &amp; compliance management</li>
+            <li>Attendance &amp; payroll automation</li>
+            <li>Full auditing &amp; TDS filing</li>
+            <li>ESI, PT &amp; gratuity management</li>
+          </ul>
+          <div class="pillar-impact">
+            <span class="impact-label">Business Impact</span>
+            <p>Leadership Focus — Executives freed to grow the business.</p>
+          </div>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="pillar-card reveal-up" data-delay="300">
+          <div class="pillar-number">04</div>
+          <div class="pillar-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M32 6l6 12h14l-11 8 4 14-13-9-13 9 4-14-11-8h14z"/><path d="M10 48h44"/><path d="M14 54h36"/></svg>
+          </div>
+          <h3>Digital Marketing &amp; Brand Identity</h3>
+          <p class="pillar-core">Driving robust brand authority and top-of-funnel growth.</p>
+          <ul class="pillar-deliverables">
+            <li>Website building, maintenance &amp; SEO</li>
+            <li>Organic, paid &amp; WhatsApp marketing</li>
+            <li>Dedicated lead management</li>
+            <li>Printing: pamphlets, hoardings, boards</li>
+          </ul>
+          <div class="pillar-impact">
+            <span class="impact-label">Business Impact</span>
+            <p>Revenue Acceleration — Consistent client acquisition pipeline.</p>
+          </div>
+        </div>
+
+        <!-- Pillar 5 -->
+        <div class="pillar-card reveal-up" data-delay="400">
+          <div class="pillar-number">05</div>
+          <div class="pillar-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 52V24l20-12 20 12v28"/><path d="M20 52V36h24v16"/><rect x="28" y="40" width="8" height="12"/><path d="M8 52h48"/></svg>
+          </div>
+          <h3>Strategic Advisory &amp; Process Optimization</h3>
+          <p class="pillar-core">Providing executive-level insights for continuous business improvement.</p>
+          <ul class="pillar-deliverables">
+            <li>Research report generation</li>
+            <li>Master report &amp; dashboard creation</li>
+            <li>Comprehensive process optimization</li>
+            <li>Data-driven decision enablement</li>
+          </ul>
+          <div class="pillar-impact">
+            <span class="impact-label">Business Impact</span>
+            <p>Competitive Edge — Optimized workflows &amp; smarter decisions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">The Integrated Advantage</span>
+        <h2 class="section-title">Most Agencies Do One Thing.<br/><span class="gradient-text">We Do Everything.</span></h2>
+        <p class="section-desc">Here is why our unified approach matters:</p>
+      </div>
+
+      <div class="advantages-grid">
+        <div class="advantage-card reveal-left">
+          <div class="adv-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="24" cy="24" r="18"/><path d="M24 12v12l8 8"/></svg>
+          </div>
+          <div class="adv-content">
+            <h3>Elimination of Coordination Chaos</h3>
+            <p>You gain a single strategic partner who owns your entire operational ecosystem. Your infrastructure, software, marketing, and compliance communicate seamlessly rather than juggling five arguing vendors. This unified ownership eliminates the friction that typically arises when multiple agencies fail to coordinate, ensuring that every component of your business works in harmony toward a shared objective. The result is a streamlined operation where decisions are made faster, implementations are more coherent, and your leadership team spends zero time mediating between external parties.</p>
+          </div>
+        </div>
+
+        <div class="advantage-card reveal-right">
+          <div class="adv-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 4v8M24 36v8M4 24h8M36 24h8"/><circle cx="24" cy="24" r="10"/><circle cx="24" cy="24" r="3"/></svg>
+          </div>
+          <div class="adv-content">
+            <h3>A Dedicated Point of Contact</h3>
+            <p>You receive centralized client support with a dedicated point of contact for any assistance, ensuring nothing gets lost in translation. This single point of accountability means you never have to repeat your requirements, track down the right person for a specific issue, or wonder about the status of a deliverable. Your dedicated contact person understands your business intimately, maintains continuity across all engagements, and serves as your strategic bridge to every specialized team within our organization, providing you with clarity and confidence at every step.</p>
+          </div>
+        </div>
+
+        <div class="advantage-card reveal-left">
+          <div class="adv-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 38l10-16 8 10 8-14 10 20"/><path d="M6 42h36"/></svg>
+          </div>
+          <div class="adv-content">
+            <h3>Cost Efficiency Through Integration</h3>
+            <p>Our unified methodology prevents redundant overlaps and miscommunications, effectively reducing costs by 30% to 40% compared to piecing together separate vendors. When you work with multiple agencies, you inevitably pay for duplicated efforts, misaligned timelines, and the hidden cost of coordination overhead. Our integrated model eliminates these inefficiencies at their source. A single team with shared context delivers more with less, passing those savings directly to you while maintaining the highest standards of quality and execution across every service vertical.</p>
+          </div>
+        </div>
+
+        <div class="advantage-card reveal-right">
+          <div class="adv-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="6" width="36" height="36" rx="4"/><path d="M14 18h20M14 26h14M14 34h8"/><path d="M34 28l6 6-6 6"/></svg>
+          </div>
+          <div class="adv-content">
+            <h3>End-to-End Software Ownership</h3>
+            <p>We don’t just set up the software; we provide hands-on training and assistance with product adoption and handle all internal IT operations so your team can focus on healthcare. Our approach goes far beyond initial deployment—we remain your technology partner, ensuring that every user in your organization is proficient, every process is optimized for the platform, and every technical issue is resolved before it impacts your operations. This deep ownership model means your software investment delivers continuous, compounding returns rather than becoming another underutilized tool.</p>
+          </div>
+        </div>
+
+        <div class="advantage-card reveal-left">
+          <div class="adv-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 4v4M24 40v4M4 24h4M40 24h4"/><path d="M10 10l3 3M35 35l3 3M10 38l3-3M35 13l3-3"/><circle cx="24" cy="24" r="8"/><path d="M20 24h8M24 20v8"/></svg>
+          </div>
+          <div class="adv-content">
+            <h3>Scalability Built-In</h3>
+            <p>Our unified systems seamlessly scale with you as your business grows from one clinic to ten, eliminating the need to vendor shop or rip-and-replace existing platforms. Every system, process, and integration we put in place is architected for growth from day one. Whether you’re adding new departments, opening additional locations, or expanding your service offerings, our infrastructure adapts without disruption. This future-proof approach protects your investment and ensures that your operational foundation remains rock-solid regardless of how ambitious your growth trajectory becomes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPLEMENTATION JOURNEY -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">The Implementation Journey</span>
+        <h2 class="section-title">How We <span class="gradient-text">Work</span></h2>
+        <p class="section-desc">A structured, six-phase approach that transforms your vision into a fully operational, revenue-generating healthcare enterprise.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item reveal-left" data-phase="1">
+          <div class="timeline-marker">
+            <span>01</span>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-label">Phase 1</span>
+            <h3>Discovery &amp; Strategy</h3>
+            <p>We conduct a thorough audit of your vision, mapping out specific operational needs and delivering detailed research reports. This foundational phase involves deep stakeholder interviews, market analysis, competitive benchmarking, and a comprehensive assessment of your current operational landscape. The output is a detailed strategic blueprint that serves as the north star for every subsequent implementation decision, ensuring that every action we take is aligned with your long-term business objectives and growth targets.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-right" data-phase="2">
+          <div class="timeline-marker">
+            <span>02</span>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-label">Phase 2</span>
+            <h3>Healthcare Setup &amp; Infrastructure</h3>
+            <p>We provide help with hospital setup, manage the hospital registration process, and handle any kind of paperwork. Our team navigates the complex regulatory landscape on your behalf, coordinating with government bodies, securing necessary licenses and certifications, and ensuring that your facility meets every compliance requirement from day one. We also oversee interior design coordination and vendor management, creating a physical infrastructure that reflects the quality and professionalism of the healthcare services you intend to deliver.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left" data-phase="3">
+          <div class="timeline-marker">
+            <span>03</span>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-label">Phase 3</span>
+            <h3>Technology Implementation</h3>
+            <p>We handle the complete IT (SaaS) setup and ensure your team is ready with dedicated training and assistance with product adoption. Every software module is configured to your specific workflows, from appointment scheduling and order management to billing, diagnostic report generation, and pharma inventory. We establish communication tools, deploy the ticket management system, and run comprehensive training programs so that every member of your team is confident and proficient from the very first day of operations.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-right" data-phase="4">
+          <div class="timeline-marker">
+            <span>04</span>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-label">Phase 4</span>
+            <h3>Operations Handover</h3>
+            <p>We finalize hiring employees and activate your attendance and payroll automation. This critical transition phase ensures that your workforce is fully onboarded, your HR policies are documented and enforced, and your automated systems are processing real data. From leave tracking and salary advance management to performance management frameworks, we build the operational machinery that allows your organization to run smoothly and efficiently without constant manual intervention from leadership.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left" data-phase="5">
+          <div class="timeline-marker">
+            <span>05</span>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-label">Phase 5</span>
+            <h3>Growth Activation</h3>
+            <p>We launch your digital marketing, handle website building and SEO, and coordinate printing work like pamphlets, hoardings, and boards. This phase marks the transition from setup to active market presence. We deploy comprehensive digital marketing strategies spanning organic search, paid advertising, and WhatsApp marketing, while simultaneously establishing your offline brand presence through professionally designed print collateral. A dedicated lead management system captures and nurtures every inquiry, converting visibility into revenue.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-right" data-phase="6">
+          <div class="timeline-marker">
+            <span>06</span>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-label">Phase 6</span>
+            <h3>Continuous Optimization</h3>
+            <p>We focus on ongoing process optimization guided by a centralized master report and dashboard. Our commitment does not end at launch. We continuously monitor key performance indicators, identify bottlenecks, and implement refinements that drive measurable improvements over time. The centralized dashboard provides your leadership team with real-time visibility into every aspect of operations, enabling data-driven decisions that keep your enterprise ahead of the curve and consistently improving its performance trajectory.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERTISE DIFFERENTIATORS -->
+  <section class="expertise" id="expertise">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">What Sets Us Apart</span>
+        <h2 class="section-title">Our Expertise <span class="gradient-text">Differentiators</span></h2>
+      </div>
+
+      <div class="expertise-grid">
+        <div class="expertise-card reveal-up" data-delay="0">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="6" width="36" height="36" rx="4"/><path d="M6 18h36"/><circle cx="18" cy="32" r="3"/><circle cx="30" cy="32" r="3"/><path d="M15 18v-6M24 18v-6M33 18v-6"/></svg>
+          </div>
+          <h3>Unified Software Ownership</h3>
+          <p>We deploy a single software that takes care of everything from billing to diagnostic report generation. This eliminates the need for multiple disconnected systems that create data silos, require separate training, and introduce integration headaches. Our unified platform ensures that every department operates on the same source of truth, enabling seamless information flow and operational coherence.</p>
+        </div>
+
+        <div class="expertise-card reveal-up" data-delay="100">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 4L6 14v20l18 10 18-10V14L24 4z"/><path d="M24 4v40"/><path d="M6 14l18 10 18-10"/></svg>
+          </div>
+          <h3>Regulatory Deep Expertise</h3>
+          <p>We specialize in the hospital registration process and all aspects of HR and compliance. Our team maintains an up-to-date, comprehensive understanding of healthcare regulations, labor laws, and compliance requirements that prevents costly regulatory missteps and ensures your facility operates within full legal compliance at all times.</p>
+        </div>
+
+        <div class="expertise-card reveal-up" data-delay="200">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="24" cy="24" r="18"/><path d="M24 12v12"/><path d="M24 24l8 4"/></svg>
+          </div>
+          <h3>Operational Lock-In Model</h3>
+          <p>We prioritize long-term retainer relationships grounded in genuine, measurable value creation. Unlike transactional vendors who disappear after deployment, we embed ourselves into your operational fabric, continuously refining and optimizing every system and process we implement for consistently superior outcomes over the long term.</p>
+        </div>
+
+        <div class="expertise-card reveal-up" data-delay="300">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 8h24l4 8-16 24L8 16l4-8z"/><path d="M20 20l8 0"/></svg>
+          </div>
+          <h3>Executive-Level Advisory</h3>
+          <p>We provide strategic guidance from seasoned industry experts, moving far beyond basic implementation. Our advisory services draw on decades of combined experience in healthcare operations, technology strategy, and business transformation to challenge assumptions and identify opportunities you may have overlooked.</p>
+        </div>
+
+        <div class="expertise-card reveal-up" data-delay="400">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 4v8M24 36v8"/><path d="M8 24h32"/><circle cx="24" cy="24" r="8"/><path d="M24 16v-4M24 36v-4M16 24h-4M36 24h-4"/></svg>
+          </div>
+          <h3>End-to-End Accountability</h3>
+          <p>A single, dedicated partner holds full responsibility for your complete operational transformation. There are no gaps between vendors, no finger-pointing when issues arise, and no ambiguity about who owns each outcome. We take full ownership from initial strategy through continuous optimization.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST SIGNALS / STATS -->
+  <section class="trust" id="trust">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Trusted By Healthcare Leaders</span>
+        <h2 class="section-title">Our Track <span class="gradient-text">Record</span></h2>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card reveal-up">
+          <div class="stat-number" data-target="20">0</div>
+          <div class="stat-suffix">+ Years</div>
+          <p class="stat-desc">Of combined industry experience navigating complex healthcare operational landscapes.</p>
+        </div>
+
+        <div class="stat-card reveal-up" data-delay="100">
+          <div class="stat-number" data-target="100">0</div>
+          <div class="stat-suffix">+ Facilities</div>
+          <p class="stat-desc">Healthcare facilities successfully implemented and operational across diverse markets.</p>
+        </div>
+
+        <div class="stat-card reveal-up" data-delay="200">
+          <div class="stat-number" data-target="0">0</div>
+          <div class="stat-suffix">Compliance Failures</div>
+          <p class="stat-desc">Zero compliance failures across all implementations — flawless regulatory track record.</p>
+        </div>
+
+        <div class="stat-card reveal-up" data-delay="300">
+          <div class="stat-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 24l6 6 12-12"/><circle cx="24" cy="24" r="18"/></svg>
+          </div>
+          <div class="stat-suffix">Dedicated Teams</div>
+          <p class="stat-desc">Enterprise clients rely on our unified software platform. We never outsource our focus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <div class="cta-primary reveal-up">
+        <div class="cta-glow"></div>
+        <h2>Ready to Transform Your Healthcare Business?</h2>
+        <p>Partner with the only consultancy that delivers end-to-end operational transformation under one roof. From facility setup to financial compliance to revenue growth — we handle it all.</p>
+        <a href="mailto:Keshav@ZeroOneConsultancy.com" class="btn btn-white">
+          <span>Schedule a Strategic Consultation</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <div class="cta-row reveal-up">
+        <div class="cta-secondary">
+          <h3>Explore Our Service Verticals in Detail</h3>
+          <p>Dive deep into each of our five service pillars and discover how they work together to create an unstoppable operational ecosystem for your healthcare enterprise.</p>
+          <a href="#services" class="btn btn-dark">
+            <span>View Detailed Service Offerings</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+        </div>
+
+        <div class="cta-tertiary">
+          <h3>Download: Healthcare Business Transformation Checklist</h3>
+          <p>Get our comprehensive checklist covering every critical milestone in your healthcare business transformation journey — from initial vision to operational excellence.</p>
+          <a href="mailto:Keshav@ZeroOneConsultancy.com?subject=Request: Healthcare Transformation Checklist" class="btn btn-outline-dark">
+            <span>Get Your Free Checklist</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="Zero One Consultancy" class="footer-logo" />
+          <p class="footer-tagline">Always On.</p>
+          <p class="footer-mission">One Partner. Complete Transformation. From facility setup to financial compliance to revenue growth — we handle it all.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <a href="#hero">Home</a>
+            <a href="#services">Services</a>
+            <a href="#why-us">Why Us</a>
+            <a href="#process">Process</a>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <a href="#services">Healthcare Setup</a>
+            <a href="#services">IT &amp; SaaS</a>
+            <a href="#services">HR &amp; Compliance</a>
+            <a href="#services">Digital Marketing</a>
+            <a href="#services">Strategic Advisory</a>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="mailto:Keshav@ZeroOneConsultancy.com">Keshav@ZeroOneConsultancy.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>2025 Zero One Consultancy. All rights reserved.</p>
+        <p>Let's discuss how we can accelerate your business growth.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
